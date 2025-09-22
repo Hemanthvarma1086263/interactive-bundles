@@ -1,0 +1,109 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f8f8;
+  padding: 32px 0;
+  text-align: center;
+}
+
+.bundle-container {
+  width: 340px;
+  margin: auto;
+  text-align: left;
+}
+
+.option-box {
+  background: #fff;
+  color: #333;
+  border: 1.5px solid #bbb;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  padding: 16px;
+  cursor: pointer;
+  transition: box-shadow 0.2s, border-color 0.2s, max-height 0.4s,
+    background-color 0.3s, color 0.3s;
+  overflow: hidden;
+  max-height: 56px;
+  position: relative;
+}
+
+.option-box.active {
+  background-color: #2a75fd;
+  color: #d1e8ff;
+  border-color: #1e52b8;
+  box-shadow: 0 4px 24px #2a75fdaa;
+  max-height: 180px;
+}
+
+.option-box.active .option-header span,
+.option-box.active .offer {
+  color: #d1e8ff;
+}
+
+/* Ensure dropdown text and labels are visible inside dark background */
+.option-box.active label,
+.option-box.active select {
+  color: #000;
+  font-weight: bold;
+}
+
+.option-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+}
+
+.offer {
+  font-size: 0.85em;
+  color: #009688;
+  margin-left: 8px;
+  font-weight: normal;
+}
+
+.highlighted {
+  color: #2a75fd;
+  font-weight: bold;
+}
+
+.option-details {
+  margin-top: 16px;
+  display: none;
+  flex-wrap: wrap;
+}
+
+.option-box.active .option-details {
+  display: block;
+}
+
+label,
+select {
+  margin-right: 12px;
+  font-size: 1em;
+}
+
+.bottom-row {
+  margin: 16px auto 0 auto;
+  width: 340px;
+  display: flex;
+  justify-content: space-between;
+  color: #2a75fd;
+  font-size: 1.05em;
+  font-weight: bold;
+}
+
+.add-to-cart {
+  margin-top: 16px;
+  padding: 14px 85px;
+  border: none;
+  background-color: #23a6f0;
+  color: #fff;
+  border-radius: 6px;
+  font-size: 1.1em;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 2px 8px #2a75fdcc;
+  display: block;
+  width: 340px;
+  margin-left: auto;
+  margin-right: auto;
+}

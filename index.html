@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bundle & Save</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h2>Bundle & Save</h2>
+  <div class="bundle-container">
+    <!-- 1 Pair -->
+    <div class="option-box" onclick="expandBox(0)">
+      <div class="option-header">
+        <span>1 Pair</span>
+        <span>DKK 195.00</span>
+        <span class="offer">50% OFF</span>
+      </div>
+      <div class="option-details" onclick="event.stopPropagation()">
+        <label>Size:</label>
+        <select>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+        </select>
+        <label>Colour:</label>
+        <select>
+          <option>Black</option>
+          <option>Blue</option>
+          <option>White</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- 2 Pair -->
+    <div class="option-box" onclick="expandBox(1)">
+      <div class="option-header">
+        <span>2 Pair</span>
+        <span>DKK 345.00</span>
+        <span class="offer highlighted">40% OFF</span>
+      </div>
+      <div class="option-details" onclick="event.stopPropagation()">
+        <label>Size:</label>
+        <select>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+        </select>
+        <label>Colour:</label>
+        <select>
+          <option>Black</option>
+          <option>Blue</option>
+          <option>White</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- 3 Pair -->
+    <div class="option-box" onclick="expandBox(2)">
+      <div class="option-header">
+        <span>3 Pair</span>
+        <span>DKK 528.00</span>
+        <span class="offer">60% OFF</span>
+      </div>
+      <div class="option-details" onclick="event.stopPropagation()">
+        <label>Size:</label>
+        <select>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+        </select>
+        <label>Colour:</label>
+        <select>
+          <option>Black</option>
+          <option>Blue</option>
+          <option>White</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <div class="bottom-row">
+    <span class="shipping">Free 2 Day Shipping</span>
+    <span class="total">Total: DKK 360.00</span>
+  </div>
+  <button class="add-to-cart">+ Add to Cart</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
